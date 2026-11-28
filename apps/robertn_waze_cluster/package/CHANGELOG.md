@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+Upstream merges of 2026-11-27 and 2026-11-28: Waze Cluster 0.6.19 with
+cluster-render 0.8.15 and waze-on-cluster 0.14.21. Android Auto reads its
+geometry by a redirect; Status names the part not found. Better
+reliability, smaller binaries and lower CPU, RAM and latency.
+
 ## 0.6.19
 
 The app uses less background CPU and memory, loads translations only for the active language, and generates the Logs QR code faster.

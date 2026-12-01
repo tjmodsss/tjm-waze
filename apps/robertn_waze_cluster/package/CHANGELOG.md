@@ -2,10 +2,12 @@
 
 ## Unreleased
 
-Upstream merges of 2026-11-27 and 2026-11-28: Waze Cluster 0.6.19 with
-cluster-render 0.8.15 and waze-on-cluster 0.14.21. Android Auto reads its
-geometry by a redirect; Status names the part not found. Better
+Upstream merges of 2026-11-27, 2026-11-28 and 2026-12-02: Waze Cluster
+0.6.20 with cluster-render 0.8.19 and waze-on-cluster 0.14.25. Boot recovery
+waits for the car's clock and keeps the recording manager's list across
+boots; cluster-render can cut windows through a target's layers. Better
 reliability, smaller binaries and lower CPU, RAM and latency.
+
 ## 0.6.20
 
 The app opens faster and uses less background CPU and memory by preparing the Logs QR code only when Logs is opened and backing off driver-profile checks when no user is signed in.

@@ -2,11 +2,14 @@
 
 ## Unreleased
 
-Upstream merges of 2026-11-27, 2026-11-28 and 2026-12-02: Waze Cluster
-0.6.20 with cluster-render 0.8.19 and waze-on-cluster 0.14.25. Boot recovery
-waits for the car's clock and keeps the recording manager's list across
-boots; cluster-render can cut windows through a target's layers. Better
-reliability, smaller binaries and lower CPU, RAM and latency.
+Upstream merges of 2026-11-27, 2026-11-28, 2026-12-02 and 2026-12-06:
+Waze Cluster 0.6.21 with cluster-render 0.9.1 and waze-on-cluster 0.14.33.
+New shaders are paced into the KOMBI, with a loss guard; the head unit's
+flash gets only what needs keeping; recovery when the KOMBI restarts; the
+HUD map fits on the F Series HUD; Save logs adds kombi-net.txt. Boot
+recovery waits for the car's clock. Better reliability, smaller binaries
+and lower CPU, RAM and latency.
+
 ## 0.6.21
 
 Starts sooner and uses less memory once the Store's deploy tool builds it with a fast start: half the code to load, and its first steps run side by side.

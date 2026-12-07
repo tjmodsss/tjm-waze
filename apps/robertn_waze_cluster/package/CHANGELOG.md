@@ -9,6 +9,14 @@ flash gets only what needs keeping; recovery when the KOMBI restarts; the
 HUD map fits on the F Series HUD; Save logs adds kombi-net.txt. Boot
 recovery waits for the car's clock. Better reliability, smaller binaries
 and lower CPU, RAM and latency.
+## 0.7.0
+
+**Turn card** (At the top, the default, Below the arrow or Off) draws the
+next manoeuvre, the arrival time and the time left over the cluster map,
+over Android Auto's only once you choose a place; **Show an example** shows
+one for 10 seconds. With CarPlay, Apple Maps, Google Maps, Waze and Yandex
+Maps put the car's arrow in the middle of the cluster map.
+Requires the waze-on-cluster released with it.
 
 ## 0.6.21
 

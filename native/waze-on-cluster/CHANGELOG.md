@@ -2,6 +2,36 @@
 
 ## Unreleased
 
+## 0.15.2
+
+The turn card writes road names in Korean, Japanese, Chinese (Simplified and Traditional), Hebrew, Arabic, Persian, Thai, Georgian and Armenian where it showed question marks: Arabic joined, Hebrew and Arabic right to left. Each script's letters are read from its own file the first time a road name needs them. Their fonts' licence (SIL Open Font License 1.1) is installed with the tool.
+
+## 0.15.1
+
+With the map on both the cluster and the HUD, the moving HUD map goes as packed blocks while the upload to the cluster is short, so the cluster map keeps more of its frame rate: at 2500 KB/s about 7 frames a second instead of about 5, with the HUD at its 10. The HUD alone still goes exact.
+
+## 0.15.0
+
+A turn card shows the next manoeuvre, the arrival time and the time left
+over the cluster map while the BMW navigation guides, CarPlay's guidance
+included: a turn, a fork, a roundabout's exit or the destination, with the
+distance and the road. It is at the top of the map unless the app's Turn
+card says Below the arrow or Off; until a place is chosen there, Android
+Auto's map, which draws its own turn card, gets none. The card never keeps
+the cluster's map slot by itself: it shows only while the map's video does.
+The arrival time shows only where it agrees with the car's clock plus the
+time left, or as that sum where the phone's is a time zone off; otherwise
+the card has none. Its font's licence (Apache-2.0) is installed with the
+tool.
+
+Apple Maps, Google Maps, Waze and Yandex Maps put the car's arrow in the
+middle of the cluster map: CarPlay's patch gives the phone a narrow safe
+area down the middle of the map (8x368 at 534,72) and asks it for the map
+alone, without its own turn card or arrival time. On a carplay build where
+the patch cannot ask for the map alone, the safe area is 504x368 at 286,72.
+An update plans the patch with the safe area for its build; one set with
+`--safe` is kept.
+
 ## 0.14.33
 
 `kombi-net.txt` is collected when you press Save logs; like the rest of the archive it is gathered in RAM and reaches the head unit's flash only inside the saved archive.

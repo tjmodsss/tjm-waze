@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.7.0
+
 Upstream merges of 2026-11-27, 2026-11-28, 2026-12-02, 2026-12-06 and
 2026-12-07: Waze Cluster 0.7.0 with cluster-render 0.9.4 and
 waze-on-cluster 0.15.2. The turn card (next manoeuvre, arrival time and
@@ -13,8 +15,6 @@ cluster waits for upload. Earlier: shaders paced into the KOMBI with a
 loss guard, recovery when the KOMBI restarts, the HUD map fits on the
 F Series HUD, Save logs adds kombi-net.txt, boot recovery waits for the
 car's clock; better reliability and lower CPU, RAM and latency.
-
-## 0.7.0
 
 **Turn card** (At the top, the default, Below the arrow or Off) draws the
 next manoeuvre, the arrival time and the time left over the cluster map,
